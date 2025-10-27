@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aimaths"
+dynamic = ["version"]
+description = 'A collection of mathematics functions and classes.'
+readme = "README.rst"
+license = { file = "LICENSE.rst" }
+keywords = ["mathematics", "math", "maths", "ai"]
+authors = [
+  { name = "davidhua", email = "david.dong.hua@gmail.com" },
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Software Development :: Build Tools",
+  "Programming Language :: Python",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+]
+requires-python = ">=3.10"
+dependencies = [
+]
+
+[project.urls]
+Documentation = "https://aimaths.readthedocs.io"
+Source = "https://github.com/ojso/aimaths"
+Homepage = "https://github.com/ojso/aimaths"
+
+[tool.hatch.version]
+path = "src/aimaths/__about__.py"
